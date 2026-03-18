@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "lab4kich",
+			"path": "."
+		},
+		{
+			"name": "lab5kich",
+			"path": "../lab5kich"
+		},
+		{
+			"name": "lab3kich",
+			"path": "../lab3kich"
+		}
+	],
+	"settings": {}
+}
